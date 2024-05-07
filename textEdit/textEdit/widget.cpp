@@ -1,0 +1,56 @@
+#include "widget.h"
+#include "ui_widget.h"
+#include <QDebug>
+
+Widget::Widget(QWidget *parent)
+    : QWidget(parent)
+    , ui(new Ui::Widget)
+{
+    ui->setupUi(this);
+}
+
+Widget::~Widget()
+{
+    delete ui;
+}
+
+
+//void Widget::on_textEdit_textChanged()
+//{
+//    //获取到多行输入框的内容
+//    const QString& text = ui->textEdit->toPlainText();
+//    ui->label->setText(text);
+//}
+
+void Widget::on_textEdit_2_textChanged()
+{
+    qDebug() << "textChanged: " << ui->textEdit->toPlainText();
+}
+
+
+void Widget::on_textEdit_2_selectionChanged()
+{
+    QTextCursor cursor = ui->textEdit->textCursor();
+    qDebug() << "selectionChanged: " << cursor.selectedText();
+}
+
+void Widget::on_textEdit_2_cursorPositionChanged()
+{
+    QTextCursor cursor = ui->textEdit->textCursor();
+    qDebug() << "cursorPositionChanged: " << cursor.position();
+}
+
+void Widget::on_textEdit_2_undoAvailable(bool b)
+{
+    qDebug() << "undoAvailable: " << b;
+}
+
+void Widget::on_textEdit_2_redoAvailable(bool b)
+{
+    qDebug() << "redoAvailable: " << b;
+}
+
+void Widget::on_textEdit_2_copyAvailable(bool b)
+{
+    qDebug() << "copyAvailable: " << b;
+}
