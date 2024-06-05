@@ -22,6 +22,7 @@ void MainWindow::on_pushButton_clicked()
     //创建messagebox
     QMessageBox* messagebox = new QMessageBox(this);
     messagebox->setText("这是一个对话框");
+    messagebox->setWindowTitle("这是第一个消息框");
     messagebox->setIcon(QMessageBox::Warning);
 
     messagebox->setStandardButtons(QMessageBox::Ok | QMessageBox::Cancel | QMessageBox::Save);  //添加内置按钮
@@ -50,4 +51,17 @@ void MainWindow::on_pushButton_clicked()
     //删除内存
     //delete messagebox;
     messagebox->setAttribute(Qt::WA_DeleteOnClose);
+}
+
+void MainWindow::on_pushButton_2_clicked()
+{
+    int result = QMessageBox::warning(this, "对话框标题", "对话框文本", QMessageBox::Ok | QMessageBox::Cancel);
+    if(result == QMessageBox::Ok)
+    {
+        qDebug() << "Ok";
+    }
+    else if(result == QMessageBox::Cancel)
+    {
+        qDebug() << "Cancel";
+    }
 }
