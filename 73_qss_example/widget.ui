@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Widget</class>
+ <widget class="QWidget" name="Widget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Widget</string>
+  </property>
+  <widget class="QCheckBox" name="checkBox">
+   <property name="geometry">
+    <rect>
+     <x>490</x>
+     <y>90</y>
+     <width>171</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QCheckBox {
+	font-size: 20px;
+}
+
+QCheckBox::indicator {
+	width: 20px;
+	height: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/checkbox-unchecked.png);
+}
+
+QCheckBox::indicator:unchecked:hover {
+	image: url(:/checkbox-unchecked_hover.png);
+}
+
+QCheckBox::indicator:unchecked:pressed {
+	image: url(:/checkbox-checked_pressed.png);
+}
+
+QCheckBox::indicator:checked {
+	image: url(:/checkbox-checked.png);
+}
+
+QCheckBox::indicator:checked:hover {
+	image: url(:/checkbox-checked_hover.png);
+}
+
+QCheckBox::indicator:checked:pressed {
+	
+	image: url(:/checkbox-unchecked_pressed.png);
+}</string>
+   </property>
+   <property name="text">
+    <string>复选框</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>60</y>
+     <width>281</width>
+     <height>131</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+	font-size: 20px;
+	border: 2px solid rgb(255, 211, 78);
+	border-radius: 10px;
+	background-color: rgb(92, 109, 122);
+	color: rgb(255, 255, 255);
+}
+
+QPushButton:pressed {
+	background-color: rgb(255, 170, 127);
+}</string>
+   </property>
+   <property name="text">
+    <string>按钮</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>370</y>
+     <width>331</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+	border-width: 2px;
+	border-color: rgb(170, 170, 255);
+	border-style: solid;
+	border-radius: 20px;
+	padding-left: 10px;
+	color: rgb(170, 85, 127);
+	font-size: 24px;
+	background-color: rgb(220, 220, 220);
+	selection-color: rgb(0, 180, 0);
+	selection-background-color: rgb(180, 0, 0);
+}</string>
+   </property>
+  </widget>
+  <widget class="QListWidget" name="listWidget">
+   <property name="geometry">
+    <rect>
+     <x>440</x>
+     <y>280</y>
+     <width>301</width>
+     <height>251</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QListWidget::item:hover {
+	background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #FAFBFE, stop: 1 #DCDEF1);
+}
+
+QListWidget::item:selected {
+	background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #6a6ea9, stop: 1 #888dd9);
+}</string>
+   </property>
+   <item>
+    <property name="text">
+     <string>111</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>222</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>333</string>
+    </property>
+   </item>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
